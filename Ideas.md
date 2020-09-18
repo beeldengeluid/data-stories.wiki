@@ -8,4 +8,4 @@ Storylines
 
 Technical
 * Show a simplified version of the graph above the search results in the Media Suite when linking back (link with linked data work to allow more aggregations to be visualised above the search results)
-* Show links as a sort 'information card' with an appealing logo (possibly the Search tool logo), the name of the query and 'explore in the Media Suite'.  (for future data stories). This draws more attention than a small link.
+* Show links as a sort 'information card' with an appealing logo (possibly the Search tool logo), the name of the query and 'explore in the Media Suite'.  (for future data stories). This draws more attention than a small link. See 'Find out more about...' on [this page](https://senxskutocnost.sng.sk/en/chapters/1-na-polceste-k-slovenskemu-statu) for examples
